@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Python Backend Developer",
+    "company": "TechNova",
+    "skills": ["python", "django", "sql"],
+    "apply_link": "https://technova.com/careers/python"
+  },
+  {
+    "title": "Software Engineer",
+    "company": "CodeWorks",
+    "skills": ["python", "sql", "rest"],
+    "apply_link": "https://codeworks.com/jobs/se"
+  }
+]
